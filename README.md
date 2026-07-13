@@ -15,8 +15,8 @@ Our framework achieved a 98.37% Directional Accuracy (DAC) using a 5-component o
 | 5-Component (Optimal) | 0.0289 | 0.0210 | 98.37 |
 
 ## Repository Structure
-* /nifty50-pred.ipynb: A high-performance hybrid model implementation for NIFTY 50 index prediction, utilizing Empirical Mode Decomposition (EMD) to isolate latent market trends and minimize predictive noise. 
-* /data: Preprocessed datasets (metadata).
+* nifty50-pred.ipynb: A high-performance hybrid model implementation for NIFTY 50 index prediction, utilizing Empirical Mode Decomposition (EMD) to isolate latent market trends and minimize predictive noise. 
+* .csv data: Preprocessed datasets (metadata).
 * Requirements: Python library dependencies.
 
 ## Installation
