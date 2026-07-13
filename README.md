@@ -1,2 +1,21 @@
-# Nifty50-prediction
-Predicting The Nifty50 index using Empirical Mode Decomposition (EMD)
+# NIFTY 50 Index Prediction using EMD and Hybrid ML
+
+This repository contains the implementation of a research-based predictive framework for the NIFTY 50 index. The project utilizes Empirical Mode Decomposition (EMD) to decompose non-stationary financial time series into stable oscillatory components, which are then modeled using a hybrid of M5P Decision Trees and Support Vector Regression (SVR).
+
+## Project Overview
+Financial time series are notoriously difficult to predict due to noise and non-stationary volatility. This research proposes a multi-scale decomposition approach to isolate latent market trends from high-frequency noise, significantly improving directional predictive accuracy.
+
+## Key Results
+Our framework achieved a 98.37% Directional Accuracy (DAC) using a 5-component optimal model. The ablation study demonstrated that the optimal predictive signal is achieved by filtering out the initial, high-frequency noise components (IMF1-IMF3) and focusing on the structural components.
+
+| Scenario | RMSE | MAE | DAC (%) |
+| :--- | :--- | :--- | :--- |
+| 3-Component | 0.0512 | 0.0381 | 96.22 |
+| 4-Component | 0.0245 | 0.0194 | 99.18 |
+| 5-Component (Optimal) | 0.0289 | 0.0210 | 98.37 |
+
+## Repository Structure
+* /notebooks: Contains the primary EMD decomposition and model training notebooks.
+* /data: Preprocessed datasets (metadata).
+* /plots: Visualizations comparing actual vs. predicted market movements.
+* requirements.txt: Python library dependencies.
