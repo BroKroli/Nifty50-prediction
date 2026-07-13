@@ -15,7 +15,13 @@ Our framework achieved a 98.37% Directional Accuracy (DAC) using a 5-component o
 | 5-Component (Optimal) | 0.0289 | 0.0210 | 98.37 |
 
 ## Repository Structure
-* /notebooks: Contains the primary EMD decomposition and model training notebooks.
+* /nifty50-pred.ipynb: Contains the primary EMD decomposition and other code required to generat.
 * /data: Preprocessed datasets (metadata).
 * /plots: Visualizations comparing actual vs. predicted market movements.
-* requirements.txt: Python library dependencies.
+* Requirements: Python library dependencies.
+
+## Installation
+Ensure you have Python 3.x installed. Install the required dependencies:
+
+```bash
+pip install -r Requirements
